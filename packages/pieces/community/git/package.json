@@ -1,0 +1,6 @@
+{
+  "name": "@automators/piece-git",
+  "version": "0.1.0",
+  "description": "Deterministic git piece: runs ONLY git with structured args via execFile (no shell).",
+  "main": "src/index.ts"
+}

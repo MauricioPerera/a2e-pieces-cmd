@@ -1,0 +1,6 @@
+{
+  "name": "@automators/piece-shell",
+  "version": "0.1.0",
+  "description": "Allowlisted terminal: run an ALLOWLISTED binary with arguments via execFile (no shell).",
+  "main": "src/index.ts"
+}

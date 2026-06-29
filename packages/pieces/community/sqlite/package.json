@@ -1,0 +1,6 @@
+{
+  "name": "@automators/piece-sqlite",
+  "version": "0.1.0",
+  "description": "Deterministic sqlite3 piece: runs ONLY sqlite3 with a db + sql argv via execFile (no shell).",
+  "main": "src/index.ts"
+}
